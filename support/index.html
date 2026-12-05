@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · Clipper</title>
+  <meta name="description" content="Help with Clipper, the clipboard history app for Mac.">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../icon.png" alt="">Clipper</a>
+      <nav>
+        <a href="./" aria-current="page">Support</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Support</h1>
+      <p class="lede">Answers to common questions, and how to get help.</p>
+
+      <h2>Getting started</h2>
+
+      <h3>Where is Clipper?</h3>
+      <p>Clipper lives in the menu bar at the top of your screen: look for the <strong>C</strong> icon. It has no Dock icon. You can also open it from anywhere with <kbd>⌃⌘V</kbd>.</p>
+
+      <h3>How do I use something I copied earlier?</h3>
+      <p>Open Clipper and click the item: it's copied again, the window closes, and you're back in your app, ready to paste with <kbd>⌘V</kbd>. Hover over an item to see all of it. You can also select just part of the text and copy that. Right-click an item for more options, like <strong>Copy as Plain Text</strong>.</p>
+
+      <h3>Can Clipper paste for me?</h3>
+      <p>Yes. Turn on <strong>Paste after choosing an item</strong> in Clipper's Settings. macOS will ask you to allow Clipper under <strong>System Settings › Privacy &amp; Security › Accessibility</strong>. Clipper uses this only to press <kbd>⌘V</kbd> for you.</p>
+
+      <h2>Troubleshooting</h2>
+
+      <h3>Nothing shows up when I copy</h3>
+      <ul>
+        <li>If macOS asked whether Clipper may read what you copy from other apps, it needs to be allowed.</li>
+        <li>Check that capturing isn't paused. The menu bar icon looks faded while it is; use the play button at the bottom of Clipper's window.</li>
+        <li>Passwords and other items that password managers mark as secret are skipped on purpose.</li>
+        <li>Very large items are skipped. You can raise the limit in Settings › Max size per item.</li>
+      </ul>
+
+      <h3>"Paste after choosing an item" doesn't paste</h3>
+      <p>Open <strong>System Settings › Privacy &amp; Security › Accessibility</strong> and make sure Clipper is switched on. If it already is, switch it off and on again.</p>
+
+      <h3>A copied file can't be pasted from Clipper</h3>
+      <p>Under Settings › Copied files, <strong>Keep a copy</strong> saves an encrypted copy, so it works even after you move or delete the original. <strong>Just the location</strong> only remembers where the file was, so a moved or deleted file can't be pasted from there.</p>
+
+      <h2>Privacy and your history</h2>
+
+      <h3>Where is my history stored?</h3>
+      <p>Only on your Mac, encrypted. Nothing is sent to the developer or to any cloud. Read the <a href="../privacy/">Privacy Policy</a> for details.</p>
+
+      <h3>How do I lock my history?</h3>
+      <p>Turn on <strong>Lock with Touch ID or password</strong> in Settings. You can choose to lock automatically after a while, and when your Mac sleeps or the screen locks.</p>
+
+      <h3>How do I delete items?</h3>
+      <p>Hover over an item and click the trash icon, or click <strong>Clear</strong> to remove everything except pinned items. In Settings you can choose how long items are kept and how many.</p>
+
+      <div class="card">
+        <h3 style="margin-top:0">Still need help?</h3>
+        <p>Open an issue at <a href="https://github.com/brillianfieri/clipper-app/issues/new">github.com/brillianfieri/clipper-app/issues</a> (needs a free GitHub account). Say which macOS version you use and what happened. Issues are public, so please don't paste anything private from your clipboard.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Brillian Fieri</span>
+      <a href="./">Support</a>
+      <a href="../privacy/">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
